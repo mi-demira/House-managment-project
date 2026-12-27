@@ -26,4 +26,9 @@ public class Employee {
 
     @Column(name="phoneNumber", length = 30)
     private String phoneNumber;
+
+    /*primary key from Company, many employees belong to one company */
+    @ManyToOne
+    @JoinColumn(name="Company_idC")
+    private Company company;
 }

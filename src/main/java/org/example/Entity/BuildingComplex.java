@@ -16,7 +16,7 @@ import java.math.BigDecimal;
 @Table(name = "Building_complex")
 public class BuildingComplex {
 
-    /*PK with autoincrement. MYSQL autoincrement, original name of column - idB*/
+    /*FK with autoincrement. MYSQL autoincrement, original name of column - idB*/
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "idB")
@@ -42,6 +42,11 @@ public class BuildingComplex {
 
     @Column(name="feeOverAge", precision = 10, scale = 2)
     private BigDecimal feeOverAge;
+
+    /*PK, many building for 1 employee */
+    @ManyToOne
+    @JoinColumn(name="Employee_idE")
+    private Employee employee;
 
 
 
