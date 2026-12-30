@@ -29,9 +29,8 @@ public class BuildingComplexRequestDTO {
     @NotNull(message = "Elevator information is required")
     private Boolean elevator;
 
-    //връзка с employee, не пренасяме цял обект, само id
-    @NotNull(message = "Employee ID is required")
-    private Long employeeId;
+    //връзка с employee, чрез id, но по условие сградата се предава на employee с най-малко сгради
+    //не е нужно да се вкарва от потребителя
 
     //проверка за отрицателни числа + да е вкарана информация
     @NotNull(message = "Area fee is required")
