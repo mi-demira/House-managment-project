@@ -13,7 +13,7 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 /*class is a table in the DB and the table*/
 @Entity
-@Table(name = "Building_complex")
+@Table(name = "Building complex")
 public class BuildingComplex {
 
     /*FK with autoincrement. MYSQL autoincrement, original name of column - idB*/

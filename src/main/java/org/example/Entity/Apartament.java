@@ -16,7 +16,7 @@ import java.util.List;
 
 
 @Entity
-@Table(name="Apartament")
+@Table(name="Apartment")
 public class Apartament {
 
     /*PK, mysql autoincrement*/
@@ -44,7 +44,7 @@ public class Apartament {
     @ManyToMany
     @JoinTable(
             /*name table in the middle*/
-            name = "Apartament_has_Owner",
+            name = "Owner_Has_Apartament",
             /*column from apartament fk*/
             joinColumns = @JoinColumn(name = "Apartament_idA"),
             /*column from owner in the middle table - Apartament has owner*/
